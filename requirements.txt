@@ -1,0 +1,13 @@
+# Core dependencies
+python-dotenv
+pydantic
+pydantic-settings
+
+# LangChain & LangGraph (최신 호환 버전)
+langchain
+langchain-community
+langgraph
+
+# CLI
+click
+rich
